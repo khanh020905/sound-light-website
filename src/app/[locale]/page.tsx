@@ -23,8 +23,8 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-[#fafafa] overflow-x-hidden pt-8">
       {/* Navbar */}
-      <nav className="fixed top-0 left-0 w-full z-50 py-6 px-12 flex justify-between items-center bg-[#fdfdfd]/80 backdrop-blur-md">
-        <div className="text-2xl font-black tracking-widest uppercase font-display">
+      <nav className="fixed top-0 left-0 w-full z-50 py-6 px-4 md:px-12 flex justify-between items-center bg-[#fdfdfd]/80 backdrop-blur-md">
+        <div className="text-lg md:text-2xl font-black tracking-widest uppercase font-display">
           SOUND.LITE
         </div>
         <ul className="hidden md:flex space-x-12 text-sm font-semibold uppercase tracking-widest text-slate-500 items-center">
@@ -32,9 +32,9 @@ export default function Home() {
           <li className="hover:text-slate-900 cursor-pointer transition-colors">{tNav('about')}</li>
           <li className="hover:text-slate-900 cursor-pointer transition-colors">{tNav('collection')}</li>
         </ul>
-        <div className="flex items-center space-x-6">
+        <div className="flex items-center space-x-2 md:space-x-6">
           <LanguageSwitcher />
-          <button className="px-6 py-2 rounded-full border border-slate-300 text-sm font-semibold uppercase tracking-widest hover:bg-slate-900 hover:text-white transition-all cursor-pointer">
+          <button className="px-5 py-1.5 md:px-7 md:py-2 rounded-full border border-slate-400 text-xs md:text-sm font-bold text-slate-800 uppercase tracking-widest hover:bg-slate-900 hover:border-slate-900 hover:text-white transition-all cursor-pointer whitespace-nowrap">
             {tNav('rent')}
           </button>
         </div>
@@ -60,7 +60,7 @@ export default function Home() {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1.5, ease: "easeOut" }}
-              className="text-[12vw] md:text-[13vw] lg:text-[14vw] font-bold uppercase tracking-tighter text-[#1a1a1a] select-none whitespace-nowrap leading-[0.8] font-display"
+              className="text-[17vw] md:text-[13vw] lg:text-[14vw] font-bold uppercase tracking-tighter text-[#1a1a1a] select-none whitespace-nowrap leading-[0.8] font-display"
             >
               SOUNDLITE
             </motion.h1>
@@ -82,7 +82,7 @@ export default function Home() {
              <div className="w-[140px] h-[38px] md:w-[190px] md:h-[50px] lg:w-[220px] lg:h-[55px] xl:w-[250px] xl:h-[60px] bg-[#fdfdfd] rounded-[50%] shadow-[inset_0_4px_10px_rgba(0,0,0,0.05)] border-b border-white transition-all duration-300"></div>
           </div>
           {/* Body of the pedestal */}
-          <div className="w-[280px] h-[350px] md:w-[380px] md:h-[400px] lg:w-[450px] lg:h-[420px] xl:w-[500px] xl:h-[450px] bg-gradient-to-b from-[#dfdfdf] via-[#ededed] to-[#fcfcfc] -mt-[40px] md:-mt-[50px] lg:-mt-[55px] xl:-mt-[65px] z-10 shadow-2xl relative overflow-hidden transition-all duration-300">
+          <div className="w-[280px] h-[500px] md:w-[380px] md:h-[400px] lg:w-[450px] lg:h-[420px] xl:w-[500px] xl:h-[450px] bg-gradient-to-b from-[#dfdfdf] via-[#ededed] to-[#fcfcfc] -mt-[40px] md:-mt-[50px] lg:-mt-[55px] xl:-mt-[65px] z-10 shadow-2xl relative overflow-hidden transition-all duration-300">
             {/* Highlight line down the center for cylindrical illusion */}
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#ffffff80] to-transparent w-full"></div>
             {/* The chevron button placed on the body of the pedestal */}
@@ -95,7 +95,7 @@ export default function Home() {
           <motion.div 
               animate={{ y: [0, -20, 0] }}
               transition={{ repeat: Infinity, duration: 6, ease: "easeInOut" }}
-              className="absolute bottom-[300px] md:bottom-[360px] lg:bottom-[380px] xl:bottom-[400px] z-30 pointer-events-none flex flex-col items-center"
+              className="absolute bottom-[450px] md:bottom-[360px] lg:bottom-[380px] xl:bottom-[400px] z-30 pointer-events-none flex flex-col items-center"
           >
              {/* Speaker Image */}
              <Image 
@@ -103,11 +103,11 @@ export default function Home() {
                 alt="High-end Speaker" 
                 width={700} 
                 height={700} 
-                className="w-[260px] md:w-[360px] lg:w-[460px] xl:w-[550px] object-contain drop-shadow-[0_45px_45px_rgba(0,0,0,0.3)] mix-blend-multiply transition-all duration-300"
+                className="w-[320px] md:w-[360px] lg:w-[460px] xl:w-[550px] object-contain drop-shadow-[0_45px_45px_rgba(0,0,0,0.3)] mix-blend-multiply transition-all duration-300"
                 priority
              />
              {/* Floating core drop shadow below the speaker, specifically on the pedestal top */}
-             <div className="absolute -bottom-10 md:-bottom-14 lg:-bottom-16 xl:-bottom-20 w-[140px] h-[18px] md:w-[190px] md:h-[22px] lg:w-[220px] lg:h-[26px] xl:w-[250px] xl:h-[30px] bg-black/15 blur-[15px] rounded-[50%] transition-all duration-300"></div>
+             <div className="absolute -bottom-10 md:-bottom-14 lg:-bottom-16 xl:-bottom-20 w-[170px] h-[20px] md:w-[190px] md:h-[22px] lg:w-[220px] lg:h-[26px] xl:w-[250px] xl:h-[30px] bg-black/15 blur-[15px] rounded-[50%] transition-all duration-300"></div>
           </motion.div>
         </div>
 
@@ -137,7 +137,7 @@ export default function Home() {
       </section>
 
       {/* About Us Section */}
-      <section className="py-32 px-6 md:px-12 max-w-7xl mx-auto">
+      <section className="pt-20 pb-12 md:pt-32 md:pb-16 px-6 md:px-12 max-w-7xl mx-auto">
         <div className="text-center mb-20 space-y-6">
           <h2 className={`text-4xl md:text-5xl lg:text-6xl font-black uppercase tracking-widest ${locale === 'en' ? 'font-display' : 'font-sans'} text-[#1a1a1a]`}>
             {tAbout('title')}
@@ -214,7 +214,7 @@ export default function Home() {
       </section>
 
       {/* Projects Highlights Section */}
-      <section className="py-32 bg-[#fafafa] relative overflow-hidden" id="projects">
+      <section className="pt-12 pb-12 md:pt-16 md:pb-16 bg-[#fafafa] relative overflow-hidden" id="projects">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           
           <div className="mb-16">

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -31,47 +31,36 @@ export default function CarouselSection() {
     return diff === 2 ? "hiddenRight" : "hiddenLeft";
   };
 
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const handleResize = () => setIsMobile(window.innerWidth < 768);
+    handleResize(); // Check initially
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   // Framer Motion layout variants
-  const variants = {
-    center: { 
-      x: "0%", 
-      scale: 1.8, 
-      opacity: 1, 
-      zIndex: 30, 
-      filter: "blur(0px)",
-    },
-    left: { 
-      x: "-160%", 
-      scale: 1, 
-      opacity: 1, 
-      zIndex: 20, 
-      filter: "blur(0px)",
-    },
-    right: { 
-      x: "160%", 
-      scale: 1, 
-      opacity: 1, 
-      zIndex: 20, 
-      filter: "blur(0px)",
-    },
-    hiddenRight: { 
-      x: "280%", 
-      scale: 0.5, 
-      opacity: 0, 
-      zIndex: 10, 
-      filter: "blur(0px)" 
-    },
-    hiddenLeft: { 
-      x: "-280%", 
-      scale: 0.5, 
-      opacity: 0, 
-      zIndex: 10, 
-      filter: "blur(0px)" 
-    }
+  const desktopVariants = {
+    center: { x: "0%", scale: 1.8, opacity: 1, zIndex: 30, filter: "blur(0px)" },
+    left: { x: "-160%", scale: 1, opacity: 1, zIndex: 20, filter: "blur(0px)" },
+    right: { x: "160%", scale: 1, opacity: 1, zIndex: 20, filter: "blur(0px)" },
+    hiddenRight: { x: "280%", scale: 0.5, opacity: 0, zIndex: 10, filter: "blur(0px)" },
+    hiddenLeft: { x: "-280%", scale: 0.5, opacity: 0, zIndex: 10, filter: "blur(0px)" }
   };
 
+  const mobileVariants = {
+    center: { x: "0%", scale: 1.5, opacity: 1, zIndex: 30, filter: "blur(0px)" },
+    left: { x: "-110%", scale: 0.75, opacity: 1, zIndex: 20, filter: "blur(0px)" },
+    right: { x: "110%", scale: 0.75, opacity: 1, zIndex: 20, filter: "blur(0px)" },
+    hiddenRight: { x: "200%", scale: 0.5, opacity: 0, zIndex: 10, filter: "blur(0px)" },
+    hiddenLeft: { x: "-200%", scale: 0.5, opacity: 0, zIndex: 10, filter: "blur(0px)" }
+  };
+
+  const variants = isMobile ? mobileVariants : desktopVariants;
+
   return (
-    <section className="relative w-full overflow-hidden bg-[#fafafa] pt-12 pb-24 flex flex-col items-center select-none">
+    <section className="relative w-full overflow-hidden bg-[#fafafa] pt-0 pb-16 md:pb-24 flex flex-col items-center select-none">
       
       {/* Container holding the layout */}
       <div className="relative w-full max-w-[1400px] mx-auto min-h-[40vh] md:min-h-[50vh] flex items-center justify-center">
@@ -97,7 +86,7 @@ export default function CarouselSection() {
                    if (position === "left") handlePrev();
                    if (position === "right") handleNext();
                  }}
-                 className={`absolute w-[120px] h-[120px] md:w-[250px] md:h-[250px] flex-shrink-0 origin-center ${
+                 className={`absolute w-[150px] h-[150px] md:w-[250px] md:h-[250px] flex-shrink-0 origin-center ${
                    position === "left" || position === "right" ? "cursor-pointer" : ""
                  }`}
                >
