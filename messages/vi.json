@@ -1,0 +1,58 @@
+{
+  "Navigation": {
+    "home": "Trang Chủ",
+    "about": "Giới Thiệu",
+    "collection": "Bộ Sưu Tập",
+    "rent": "Thuê Ngay"
+  },
+  "Hero": {
+    "title": "TRẢI NGHIỆM",
+    "elevate": "NÂNG TẦM SỰ KIỆN.",
+    "subtitle": "Hòa quyện giữa sự sang trọng và âm thanh đỉnh cao với dịch vụ cho thuê thiết bị âm thanh và ánh sáng cao cấp của chúng tôi.",
+    "left": "Trái",
+    "right": "Phải",
+    "contactNow": "Liên Hệ Ngay",
+    "viewGear": "Xem Thiết Bị"
+  },
+  "About": {
+    "title": "GIỚI THIỆU",
+    "subtitle": "Năng lượng ở trạng thái tinh khiết nhất.",
+    "paragraph1": "SOUND.LITE là công ty sản xuất sự kiện cao cấp nổi tiếng với việc mang đến chất lượng âm thanh không gì sánh kịp và trải nghiệm ánh sáng chìm đắm. Được thành lập từ năm 2018, chúng tôi kết hợp công nghệ tiên tiến và thiết kế sân khấu thanh lịch để tạo ra không gian nghe nhìn đặc biệt cho các sự kiện hạng sang.",
+    "paragraph2": "Chúng tôi tự hào sở hữu kho thiết bị đa dạng và cao cấp, giành được nhiều giải thưởng nhờ sự kết hợp độc đáo giữa chất lượng âm thanh vượt trội và thẩm mỹ sân khấu hấp dẫn. Là người tiên phong trong ngành sự kiện cao cấp, chúng tôi kết hợp công nghệ hàng đầu với thiết kế tuyệt đẹp.",
+    "whyChooseUs": "TẠI SAO CHỌN SOUND.LITE",
+    "reason1Title": "Đỉnh Cao Âm Thanh",
+    "reason1Desc": "Thiết bị nhập khẩu 100% từ các thương hiệu Hi-end hàng đầu.",
+    "reason2Title": "Nhân Sự Chuyên Gia",
+    "reason2Desc": "Đội ngũ kỹ thuật viên hơn 5 năm kinh nghiệm thực chiến.",
+    "reason3Title": "Thẩm Mỹ Sân Khấu",
+    "reason3Desc": "Setup tinh tế, gọn gàng, tôn lên sự sang trọng của sự kiện."
+  },
+  "Collection": {
+    "title1": "THIẾT BỊ",
+    "title2": "CHO THUÊ",
+    "viewAll": "XEM TOÀN BỘ BST"
+  },
+  "Categories": {
+    "all": "Tất Cả",
+    "speaker": "Loa Sân Khấu",
+    "mixer": "Bàn Mixer",
+    "lighting": "Đèn",
+    "mic": "Micro"
+  },
+  "Product": {
+    "rentNow": "Thuê",
+    "specs": "Thông Số",
+    "pricePerDay": "VNĐ / Ngày"
+  },
+  "Contact": {
+    "title": "LIÊN HỆ",
+    "subtitle": "Hỗ Trợ: 090 123 4567"
+  },
+  "Projects": {
+    "title": "DỰ ÁN",
+    "subtitle": "TIÊU BIỂU",
+    "weddings": "Tiệc Cưới Cao Cấp",
+    "largeEvents": "Sự Kiện Lớn & Concert",
+    "desc": "Trải nghiệm thực tế không gian âm thanh và ánh sáng vô song mà chúng tôi mang đến cho hàng trăm sự kiện lớn nhỏ."
+  }
+}

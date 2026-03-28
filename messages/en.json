@@ -1,0 +1,58 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "collection": "Collection",
+    "rent": "Rent"
+  },
+  "Hero": {
+    "title": "EXPERIENCE",
+    "elevate": "ELEVATE YOUR EVENT.",
+    "subtitle": "Get your sonic fix where luxury meets acoustical euphoria with our premium audio and lighting rentals.",
+    "left": "Left",
+    "right": "Right",
+    "contactNow": "Contact Now",
+    "viewGear": "View Gear"
+  },
+  "About": {
+    "title": "ABOUT US",
+    "subtitle": "Energy in its purest state.",
+    "paragraph1": "SOUND.LITE is a premium event production company renowned for delivering unmatched sound quality and immersive lighting experiences. Founded in 2018, we blend advanced technology and elegant stage design to create exceptional audio-visual atmospheres for luxury events.",
+    "paragraph2": "We are renowned for our large inventory of high-end equipment, earning awards for the unique fusion of superior audio quality and appealing stage aesthetics. As a leader in the luxury event industry, we combine top-tier technology with beautiful design.",
+    "whyChooseUs": "WHY CHOOSE SOUND.LITE",
+    "reason1Title": "Sonic Excellence",
+    "reason1Desc": "100% imported equipment from top-tier Hi-end brands.",
+    "reason2Title": "Expert Crew",
+    "reason2Desc": "Professional technicians with over 5 years of field experience.",
+    "reason3Title": "Aesthetic Stage",
+    "reason3Desc": "Elegant, uncluttered setups that elevate your event's luxury."
+  },
+  "Collection": {
+    "title1": "RENTAL",
+    "title2": "COLLECTION",
+    "viewAll": "VIEW ALL SHOWCASE"
+  },
+  "Categories": {
+    "all": "All",
+    "speaker": "Speakers",
+    "mixer": "Mixers",
+    "lighting": "Lights",
+    "mic": "Microphones"
+  },
+  "Product": {
+    "rentNow": "Rent",
+    "specs": "Specs",
+    "pricePerDay": "VND / Day"
+  },
+  "Contact": {
+    "title": "CONTACT",
+    "subtitle": "Hotline: 090 123 4567"
+  },
+  "Projects": {
+    "title": "FEATURED",
+    "subtitle": "PROJECTS",
+    "weddings": "Luxury Weddings",
+    "largeEvents": "Large Events & Concerts",
+    "desc": "Real experiences of the unparalleled sound and lighting spaces we deliver for hundreds of events."
+  }
+}
